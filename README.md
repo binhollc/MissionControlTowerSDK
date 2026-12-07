@@ -1,4 +1,10 @@
 # Binho Mission Control C++ SDK (BMC C++ SDK)
+
+> [!WARNING]
+> **Deprecated — no longer maintained.** For Supernova and Pulsar in Python, use [pycosmicsdk](https://pypi.org/project/pycosmicsdk/) (`pip install pycosmicsdk`): [docs](https://binhollc.github.io/pycosmicsdk/) · [migration guide](https://binhollc.github.io/pycosmicsdk/migration.html). For C++, use [CosmicSDK](https://binhollc.github.io/CosmicSDK/). Questions: [support.binho.io](https://support.binho.io).
+>
+> Binho Nova is not supported by the new stack; for Nova in Python, use [binho-python-package](https://github.com/binhollc/binho-python-package).
+
 A C++ dynamic library for interacting with Binho host adapters
 
 ## Prerequisites
